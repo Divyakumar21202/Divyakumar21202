@@ -1,6 +1,6 @@
 # Hi, I'm DivyaKumar Patel
 
-### Software Developer | Backend Engineering | Flutter | AI & Agentic Systems
+### Software Developer | Backend Engineering | AI & Agentic Systems | Flutter
 
 I enjoy building scalable applications, optimizing backend systems, and exploring AI-powered solutions to real-world problems.
 
